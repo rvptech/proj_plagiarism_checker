@@ -1,4 +1,4 @@
-# Plagiarism-checker-Python
+# Plagiarism Checker
 
 This repo consists of a source code of a Python script which detects plagiarism in a textual document using **cosine similarity**.
 
@@ -24,7 +24,7 @@ To run this code you need to have your textual documents in your project directo
 
 ```bash
 $-> cd Plagiarism-checker-Python
-$ Plagiarism-checker-Python-> python3 app.py
+$ Plagiarism-checker-> python3 app.py
 ('john.txt', 'juma.txt', 0.5465972177348937)
 ('fatma.txt', 'john.txt', 0.14806887549598566)
 ('fatma.txt', 'juma.txt', 0.18643448370323362)
